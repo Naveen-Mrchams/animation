@@ -1,0 +1,94 @@
+/* scrollBar.module.css */
+
+.scrollSection {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #f7f5f0; /* light neutral background */
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.cardsContainer {
+  display: flex;
+  flex-direction: row;
+  height: 450px;
+  gap: 20px;
+  align-items: flex-start;
+  padding-left: 20px;
+}
+
+.card {
+  width: 100vw;
+  height: 450px;
+  border-radius: 15px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #f7f5f0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1rem;
+}
+
+.cardContent h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: auto; /* push bottomContent down */
+  color: #1e1e1e;
+}
+
+/* bottomContent wraps ul + p and stays at bottom */
+.bottomContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.bottomContent ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 0.5rem 0;
+}
+
+.bottomContent li {
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+/* Day badge */
+.dayBadge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: #ff7200;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.card1 {
+  background-color: #ff661a;
+}
+.card2 {
+  background-color: #ff661a;
+}
+.card3 {
+  background-color: #ff661a;
+}
+.card4 {
+  background-color: #ff661a;
+}
